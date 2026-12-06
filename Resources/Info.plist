@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key><string>local.audiocapture.recorder</string>
+    <key>CFBundleExecutable</key><string>AudioCapture</string>
+    <key>CFBundleName</key><string>Audio Capture</string>
+    <key>CFBundleDisplayName</key><string>Audio Capture</string>
+    <key>CFBundleVersion</key><string>5</string>
+    <key>CFBundleShortVersionString</key><string>1.4</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+    <key>CFBundleDevelopmentRegion</key><string>ru</string>
+    <key>CFBundleLocalizations</key><array><string>ru</string></array>
+    <key>CFBundleIconFile</key><string>AppIcon</string>
+    <key>NSPrincipalClass</key><string>NSApplication</string>
+    <key>LSMinimumSystemVersion</key><string>15.0</string>
+    <key>LSApplicationCategoryType</key><string>public.app-category.music</string>
+    <key>NSAudioCaptureUsageDescription</key>
+    <string>Audio Capture записывает воспроизводимый системный звук или звук выбранного приложения в указанную вами папку.</string>
+</dict>
+</plist>

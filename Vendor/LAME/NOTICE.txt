@@ -1,0 +1,8 @@
+Audio Capture includes the standalone LAME 4.0 MP3 encoder.
+LAME is copyright its authors. https://lame.sourceforge.io/
+See COPYING and LICENSE for the upstream license and notices.
+The unmodified corresponding source archive and the build script for both macOS
+architectures are included alongside this notice. The command-line encoder is
+a separate executable in Contents/Helpers/lame. The decoder is disabled.
+Source: https://downloads.sourceforge.net/project/lame/lame/4.0/lame-4.0.tar.gz
+SHA-256: 3df5124d5ad3a98312ffd7ba6a9b36230e4f8a3e66d3ce0f425e336c32d216eb
